@@ -1,0 +1,42 @@
+# Virtual environment
+venv/
+
+# Data files
+data/train.csv
+data/test.csv
+
+# Large/intermediate pkl files
+data/sbert_model.pkl
+data/train_full.pkl
+data/test_full.pkl
+data/train_meta.pkl
+data/test_meta.pkl
+data/train_tfidf.pkl
+data/test_tfidf.pkl
+data/train_sbert_meta.pkl
+data/test_sbert_meta.pkl
+data/train_tfidf_meta.pkl
+data/test_tfidf_meta.pkl
+data/train_meta_only.pkl
+data/test_meta_only.pkl
+data/train_y_state.pkl
+data/train_y_intensity.pkl
+data/xgb_state.pkl
+data/xgb_intensity.pkl
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Cursor/VSCode
+.vscode/
+.cursor/
