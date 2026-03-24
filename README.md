@@ -38,7 +38,7 @@ arvyax-assignment/
 
 ## Setup
 ```bash
-git clone <repo-url>
+git clone https://github.com/maclin-oss/arvyax-assignment.git
 cd arvyax-assignment
 python -m venv venv
 source venv/bin/activate
